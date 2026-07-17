@@ -1,0 +1,2 @@
+welcome to cognifyz python internship!
+this is file manipulation task.

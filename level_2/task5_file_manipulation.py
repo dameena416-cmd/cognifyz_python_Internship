@@ -1,0 +1,10 @@
+file=open("sample.txt","w")
+file.write("welcome to cognifyz python internship!\n")
+file.write("this is file manipulation task.")
+file.close()
+
+file=open("sample.txt","r")
+content = file.read()
+print("File content:")
+print(content)
+file.close()
